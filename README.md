@@ -1,3 +1,10 @@
+<!-- retrovee-portfolio -->
+> **Retrovee workspace**
+>
+> I keep this fork as a reference for Retrovee. Focus: Technical storefront SEO audits.
+>
+> Original project: [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo). The upstream project supplies the tools and documentation below.
+
 <!--
   Claude SEO (claude-seo): free, open-source SEO audit plugin for Claude Code by Agrici Daniel.
   Technical SEO, Core Web Vitals, E-E-A-T, Schema.org, AI search (GEO), local SEO, e-commerce and international SEO.
